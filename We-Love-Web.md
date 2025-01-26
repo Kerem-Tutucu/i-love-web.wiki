@@ -1,4 +1,4 @@
-## # Emiel van Betsbrugge
+##  Emiel van Betsbrugge
 Emiel is een WebGL developer bij Active Theory, een bureau dat zich richt op het ontwikkelen van interactieve ervaringen zoals games, installaties, en websites. Ze zijn verantwoordelijk voor iconische projecten zoals Spotify Wrapped en de Patronus quiz voor Harry Potter. Emiel deelt zijn kennis over hoe web development projecten zich ontwikkelen, van concept tot uitvoering, en hoe technologie en creativiteit samenkomen in complexe digitale projecten.
 
 ## Dave Bitter
