@@ -67,7 +67,7 @@ Zijn kernboodschap: *toegankelijk ontwerpen is niet moeilijk, je moet er alleen 
 
 ### Hidde de Vries: Duurzaamheid op het Web
 
-Hoewel ik een deel van zijn presentatie heb gemist, vertelde Hidde de Vries in zijn talk over de ecologische impact van websites en hoe dat zich vertaalt naar CO₂-uitstoot. Webservers draaien 24/7 en kosten veel energie. Vooral met de opkomst van AI en grote datacenters neemt dit verbruik sterk toe.
+Hidde de Vries vertelde in zijn talk over de ecologische impact van websites en hoe dat zich vertaalt naar CO₂-uitstoot. Webservers draaien 24/7 en kosten veel energie. Vooral met de opkomst van AI en grote datacenters neemt dit verbruik sterk toe.
 
 Hij gaf ook praktische tips over hoe je als developer het web groener kunt maken:
 
